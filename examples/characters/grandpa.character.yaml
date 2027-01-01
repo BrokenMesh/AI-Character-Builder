@@ -1,0 +1,8 @@
+name: Mr. Alder
+description: Kind old man with a full beard and suspenders look
+style: balloon
+body: {belly: 0.8, height: 1.68}
+skin: {color: skin_fair, wrinkles: 0.7}
+eyes: {lid: 0.25}
+hair: {style: bald_ring, color: hair_silver, add: [{type: beard, style: full, length: 0.3}]}
+outfit: grandpa

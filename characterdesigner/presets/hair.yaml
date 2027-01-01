@@ -1,0 +1,44 @@
+# Hairstyles. `hair: {style: bob, color: hair_black}`. Settings next to style change the first part. `add` puts more parts on top.
+# short
+buzz_cut: {text: "Shaved to a few millimetres", group: short, pieces: [{type: buzz}]}
+fade: {text: "Flat short top with shaved sides", group: short, pieces: [{type: buzz, sides: 0.42, strength: 0.5, fade: 0.6}, {type: shell, front: 0.84, sides: 0.72, back: 0.62, volume: 0.15, top: 0.5, split: 0.1, ridge: 0.3, locks: 18, messy: 0.2}]}
+flat_top: {text: "High box cut", group: short, pieces: [{type: buzz, sides: 0.42, strength: 0.6}, {type: shell, front: 0.85, sides: 0.74, back: 0.66, volume: 0.35, top: 1.6, split: 0, ridge: 0.05, locks: 14, messy: 0}]}
+short_messy: {text: "Short boyish hair with a jagged fringe", group: short, pieces: [{type: shell, front: 0.68, sides: 0.42, back: 0.18, messy: 0.55, split: 0.45, volume: 0.35}]}
+short_neat: {text: "Short tidy hair", group: short, pieces: [{type: shell, front: 0.80, sides: 0.52, back: 0.25, volume: 0.22, split: 0.2, messy: 0.1, sweep: 0.4}]}
+side_part: {text: "Combed to the side, gentleman", group: short, pieces: [{type: shell, front: 0.80, sides: 0.50, back: 0.22, part: left, volume: 0.3, top: 0.6, split: 0.12, ridge: 0.35, messy: 0.05}]}
+spiky: {text: "Spikes standing up", group: short, pieces: [{type: shell, front: 0.80, sides: 0.50, back: 0.22, volume: 0.2, messy: 0.3}, {type: locks, place: top, count: 20, length: 0.34, width: 0.24, lift: 0.95, bend: -0.12, thick: 0.7, messy: 0.25}]}
+quiff: {text: "Combed up at the front", group: short, pieces: [{type: shell, front: 0.82, sides: 0.52, back: 0.24, volume: 0.22, quiff: 1.1, split: 0.12, messy: 0.12, ridge: 0.7}]}
+mohawk: {text: "Stripe of high hair", group: short, pieces: [{type: buzz, strength: 0.4}, {type: locks, place: mohawk, count: 14, length: 0.42, width: 0.20, lift: 1}]}
+afro_short: {text: "Short curls", group: short, pieces: [{type: cloud, volume: 0.35, curls: 0.5, curl_size: 0.22, sides: 0.46, back: 0.18}]}
+curly_short: {text: "Loose short curls", group: short, pieces: [{type: cloud, front: 0.74, sides: 0.40, back: 0.14, volume: 0.5, top: 0.6, curls: 1, curl_size: 0.34}]}
+bald_ring: {text: "Bald with a ring of hair at the sides", group: short, pieces: [{type: buzz, sides: 0.42, back: 0.15, temple: 76, strength: 0.95, fade: 0.05, upper: 0.66}]}
+pixie: {text: "Short female cut with long fringe", group: short, pieces: [{type: shell, front: 0.62, sides: 0.36, back: 0.14, sweep: 0.5, volume: 0.3, split: 0.4, messy: 0.35, locks: 16}]}
+undercut: {text: "Long on top and combed back, shaved sides", group: short, pieces: [{type: buzz, sides: 0.42, strength: 0.5, fade: 0.5}, {type: shell, front: 0.82, sides: 0.68, back: 0.55, volume: 0.2, quiff: 0.7, split: 0.15, messy: 0.15, ridge: 0.7}]}
+slicked_back: {text: "Combed straight back", group: short, pieces: [{type: shell, front: 0.84, sides: 0.46, back: 0.16, temple: 62, volume: 0.12, top: 0.8, split: 0.08, ridge: 0.6, locks: 22, messy: 0.05, ears: false}]}
+# medium
+bob: {text: "Straight to the chin with fringe", group: medium, pieces: [{type: shell, front: 0.62, sides: 0.06, back: 0.02, volume: 0.45, split: 0.12, flare: -0.35, messy: 0.08, ridge: 0.35, locks: 18}]}
+bob_parted: {text: "Chin length with middle parting", group: medium, pieces: [{type: shell, front: 0.62, sides: 0.05, back: 0, part: middle, volume: 0.4, split: 0.2, flare: -0.2, messy: 0.12, locks: 20}]}
+shag: {text: "Layered messy hair to the neck", group: medium, pieces: [{type: shell, front: 0.58, sides: 0.12, back: -0.12, volume: 0.6, split: 0.6, messy: 0.8, flare: 0.5}]}
+curtains: {text: "Middle parting that falls to both sides", group: medium, pieces: [{type: shell, front: 0.60, sides: 0.35, back: 0.12, part: middle, volume: 0.45, split: 0.35, messy: 0.2, locks: 18}]}
+surfer: {text: "Wavy to the neck", group: medium, pieces: [{type: shell, front: 0.62, sides: 0.0, back: -0.15, part: left, wave: 0.7, volume: 0.5, split: 0.4, messy: 0.4, flare: 0.3, locks: 18}]}
+afro: {text: "Large round afro", group: medium, pieces: [{type: cloud, volume: 1.7, top: 0.1, curls: 0.6, curl_size: 0.28, sides: 0.30, back: 0.06}]}
+mullet: {text: "Short in front, long at the back", group: medium, pieces: [{type: shell, front: 0.76, sides: 0.42, back: -0.35, volume: 0.4, split: 0.5, messy: 0.5, flare: 0.3}]}
+# long
+long_straight: {text: "Straight over the shoulders with fringe", group: long, pieces: [{type: shell, front: 0.60, sides: -0.45, back: -0.8, volume: 0.35, split: 0.3, messy: 0.2}]}
+long_messy: {text: "Shoulder length with jagged ends and fringe, like the farmer girl", group: long, pieces: [{type: shell, front: 0.54, sides: -0.12, back: -0.28, volume: 0.45, split: 0.5, messy: 0.55, flare: 0.6}]}
+long_parted: {text: "Long with middle parting", group: long, pieces: [{type: shell, front: 0.60, sides: -0.55, back: -0.9, part: middle, volume: 0.35, split: 0.25, messy: 0.15, locks: 20}]}
+long_wavy: {text: "Long waves, parted on one side", group: long, pieces: [{type: shell, front: 0.60, sides: -0.45, back: -0.75, part: left, wave: 0.9, volume: 0.6, split: 0.3, messy: 0.3, flare: 0.3, locks: 18}]}
+very_long: {text: "Down to the hips", group: long, pieces: [{type: shell, front: 0.58, sides: -0.9, back: -1.7, volume: 0.35, split: 0.35, messy: 0.25}]}
+dreadlocks: {text: "Thick dreadlocks to the shoulders", group: long, pieces: [{type: shell, front: 0.82, sides: 0.45, back: 0.20, volume: 0.1, split: 0.1, locks: 24}, {type: locks, place: all, count: 60, length: 0.85, width: 0.12, thick: 1, lift: 0.05, bend: 1.0, blunt: 1, offset: 0.3, messy: 0.25}]}
+# tied
+ponytail: {text: "High ponytail with fringe", group: tied, pieces: [{type: shell, front: 0.62, sides: 0.40, back: 0.20, volume: 0.12, split: 0.25, messy: 0.2, ears: false}, {type: tail, style: pony, height: 0.80, length: 1.1, width: 0.42, lift: 0.6}]}
+low_ponytail: {text: "Low ponytail", group: tied, pieces: [{type: shell, front: 0.82, sides: 0.44, back: 0.14, temple: 62, volume: 0.05, split: 0.05, messy: 0, ears: false}, {type: tail, style: pony, height: 0.32, length: 0.95, width: 0.36}]}
+pigtails: {text: "Two tails with fringe", group: tied, pieces: [{type: shell, front: 0.60, sides: 0.34, back: 0.14, volume: 0.2, split: 0.3, messy: 0.2}, {type: tail, style: pony, side: both, length: 0.8}]}
+braids: {text: "Two braids", group: tied, pieces: [{type: shell, front: 0.60, sides: 0.32, back: 0.12, part: middle, volume: 0.2, split: 0.2, messy: 0.1, locks: 18}, {type: tail, style: braid, side: both, height: 0.25, length: 1.0, width: 0.30, lift: 0.1}]}
+braid: {text: "One long braid at the back", group: tied, pieces: [{type: shell, front: 0.66, sides: 0.36, back: 0.12, volume: 0.2, split: 0.2, messy: 0.15}, {type: tail, style: braid, height: 0.35, length: 1.3}]}
+bun: {text: "Knot on top of the head", group: tied, pieces: [{type: shell, front: 0.82, sides: 0.44, back: 0.16, temple: 62, volume: 0.05, split: 0.05, messy: 0, ears: false}, {type: tail, style: bun, height: 0.95, width: 0.38}]}
+low_bun: {text: "Knot at the neck", group: tied, pieces: [{type: shell, front: 0.82, sides: 0.42, back: 0.14, temple: 62, volume: 0.05, split: 0.05, messy: 0, ears: false}, {type: tail, style: bun, height: 0.38, width: 0.36}]}
+space_buns: {text: "Two knots", group: tied, pieces: [{type: shell, front: 0.62, sides: 0.35, back: 0.14, volume: 0.15, split: 0.25, messy: 0.15}, {type: tail, style: bun, side: both, height: 0.92}]}
+drills: {text: "Two curled tails", group: tied, pieces: [{type: shell, front: 0.60, sides: 0.34, back: 0.12, volume: 0.25, split: 0.3, messy: 0.2}, {type: tail, style: drill, side: both, length: 1.1, width: 0.40, lift: 0.3}]}
+man_bun: {text: "Tied up with shaved sides", group: tied, pieces: [{type: buzz, sides: 0.42, strength: 0.5, fade: 0.5}, {type: shell, front: 0.84, sides: 0.68, back: 0.55, volume: 0.12, split: 0.05, messy: 0}, {type: tail, style: bun, height: 0.80}]}
+# beards, add them to a style: add: [{type: beard, style: full}]

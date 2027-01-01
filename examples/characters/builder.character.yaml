@@ -1,0 +1,7 @@
+name: Rosa
+description: Strong builder with a braid
+style: farm
+body: {sex: female, muscle: 0.6}
+skin: {color: skin_olive}
+hair: {style: braid, color: hair_espresso}
+outfit: builder

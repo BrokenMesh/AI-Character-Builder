@@ -1,0 +1,5 @@
+name: Tim the farm boy
+description: Friendly boy with straw hat, plaid shirt, blue overalls and brown boots
+style: farm
+hair: {style: short_messy, color: hair_auburn, front: 0.6, sides: 0.25}
+outfit: farmer

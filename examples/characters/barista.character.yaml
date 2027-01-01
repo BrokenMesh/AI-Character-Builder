@@ -1,0 +1,14 @@
+name: Lea
+description: Barista with space buns, striped shirt and apron
+style: cartoon
+body: {sex: female}
+eyes: {color: green}
+brows: {style: line}
+skin: {color: skin_fair, freckles: 0.6}
+hair: {style: space_buns, color: hair_ginger}
+clothes:
+- {type: striped_shirt}
+- {type: skinny_jeans}
+- {type: sneakers, color: coral}
+- {type: apron, color: dark_green}
+- {type: held, item: cup}

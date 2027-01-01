@@ -1,0 +1,17 @@
+name: Benny
+description: Tired guy from the corner, satirical adult look
+style: balloon
+eyes: {lid: 0.45}
+mouth: {style: smirk}
+skin: {color: skin_light}
+hair:
+  style: surfer
+  color: hair_dark_blonde
+  add:
+  - {type: beard, style: goatee, length: 0.2}
+clothes:
+- {type: tshirt, color: cream, paint: [{type: print, shape: star, color: red}]}
+- {type: flannel_open, color: dark_green}
+- {type: baggy_jeans}
+- {type: skate_shoes}
+- {type: beanie, color: rust}

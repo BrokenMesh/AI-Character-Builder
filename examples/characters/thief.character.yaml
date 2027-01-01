@@ -1,0 +1,15 @@
+name: Nox
+description: Quiet thief with a hood, crowbar and bag
+style: cartoon
+eyes: {color: gray, lid: 0.3}
+brows: {angle: 8}
+mouth: {style: smirk}
+hair: {style: short_messy, color: hair_black}
+clothes:
+- {type: hoodie_up, color: charcoal}
+- {type: cargo_pants, color: dark_gray}
+- {type: high_tops, color: black}
+- {type: gloves, color: black}
+- {type: bag, kind: backpack, color: olive}
+- {type: held, item: crowbar}
+pose: hold

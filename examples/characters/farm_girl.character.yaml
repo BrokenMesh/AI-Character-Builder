@@ -1,0 +1,14 @@
+name: Mira the farm girl
+description: Small farmer with a straw hat, mint shirt and hoe
+style: chibi
+body: {sex: female, bust: 0.1}
+eyes: {color: blue}
+mouth: {style: smile}
+skin: {color: skin_light, blush: 0.6}
+hair: {style: long_messy, color: hair_chestnut, front: 0.5, sides: 0.02, back: -0.1, flare: 1.0}
+outfit: farm_girl
+colors: {tunic: {color: mint, length: 0.95, flare: 0.35, paint: [{type: print, shape: flower, color: pink, size: 0.12, x: -0.04, y: 0.12}]}}
+add_clothes:
+- {type: gloves, color: sage}
+- {type: held, item: hoe}
+pose: hold

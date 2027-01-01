@@ -1,0 +1,113 @@
+# Ready garments. Use the name as type and change any setting: {type: hoodie, color: red}
+# `type` is the tool behind it, everything else are its settings.
+
+# tops
+tshirt: {text: "Plain T-shirt", group: tops, type: top, color: white, sleeves: 0.42, neck: crew}
+tshirt_v: {text: "T-shirt with V-neck", group: tops, type: top, color: sky, sleeves: 0.40, neck: v, neck_depth: 0.3}
+band_shirt: {text: "Black T-shirt with a print", group: tops, type: top, color: charcoal, sleeves: 0.45, fit: 0.6, paint: [{type: print, shape: skull, size: 0.16}]}
+striped_shirt: {text: "Long sleeve with sailor stripes", group: tops, type: top, color: white, sleeves: 0.95, fit: 0.4, paint: [{type: stripes, color: navy, width: 0.014, gap: 0.032}]}
+long_sleeve: {text: "Simple long sleeved shirt", group: tops, type: top, color: gray, sleeves: 1, fit: 0.4}
+tank_top: {text: "Sleeveless shirt with straps", group: tops, type: top, color: white, sleeves: 0, neck: tank, fit: 0.3}
+crop_top: {text: "Short tight top", group: tops, type: top, color: pink, length: -0.4, fit: 0.1, sleeves: 0.25, neck: scoop, neck_depth: 0.2}
+tube_top: {text: "Strapless top", group: tops, type: top, color: red, length: 0.1, fit: 0.05, sleeves: 0, neck: strapless}
+polo: {text: "Polo shirt", group: tops, type: top, color: green, sleeves: 0.42, collar: shirt, close: buttons, buttons: 2, cuff: band, trim_color: white}
+dress_shirt: {text: "Ironed shirt", group: tops, type: top, color: white, sleeves: 1, collar: shirt, close: buttons, buttons: 6, cuff: band, fit: 0.35, tucked: true}
+plaid_shirt: {text: "Checked farmer shirt with rolled sleeves", group: tops, type: top, color: white, sleeves: 0.55, collar: shirt, close: buttons, cuff: rolled, fit: 0.5, pocket: chest, paint: [{type: plaid, color: red, color2: dark_red, size: 0.055}]}
+flannel_open: {text: "Open flannel shirt, worn over a T-shirt", group: tops, type: top, color: dark_red, sleeves: 0.95, collar: shirt, open: 0.55, fit: 0.65, paint: [{type: plaid, color: charcoal, color2: cream, size: 0.07}]}
+hawaii_shirt: {text: "Loose holiday shirt with flowers", group: tops, type: top, color: teal, sleeves: 0.45, collar: shirt, close: buttons, fit: 0.7, neck: v, neck_depth: 0.2, paint: [{type: dots, shape: flower, color: cream, size: 0.05, gap: 0.085}]}
+work_shirt: {text: "Work shirt with two pockets", group: tops, type: top, color: army, sleeves: 0.95, collar: shirt, close: buttons, pocket: two_chest, fit: 0.5}
+blouse: {text: "Light blouse with puffed sleeves", group: tops, type: top, color: cream, sleeves: 0.9, puff: 0.6, sleeve_fit: 0.8, cuff: band, collar: shirt, close: buttons, waist: 0.4, tucked: true}
+tunic: {text: "Long wide shirt that opens towards the bottom", group: tops, type: top, color: mint, length: 1.15, flare: 0.5, fit: 0.4, sleeves: 0.45}
+turtleneck: {text: "Sweater with a high collar", group: tops, type: top, color: charcoal, sleeves: 1, neck: high, fit: 0.25}
+sweater: {text: "Knitted sweater", group: tops, type: top, color: mustard, sleeves: 1, cuff: rib, gather: 0.4, fit: 0.55, paint: [knit]}
+sweatshirt: {text: "Sweatshirt without a hood", group: tops, type: top, color: light_gray, sleeves: 1, cuff: rib, gather: 0.6, fit: 0.6, sleeve_fit: 0.7}
+hoodie: {text: "Hoodie with pocket and cords", group: tops, type: top, color: red, sleeves: 1, collar: hood, cuff: rib, gather: 0.8, pocket: kangaroo, cords: true, fit: 0.65, sleeve_fit: 0.8}
+hoodie_up: {text: "Hoodie with the hood over the head", group: tops, type: top, color: charcoal, sleeves: 1, collar: hood_up, cuff: rib, gather: 0.8, pocket: kangaroo, cords: true, fit: 0.65, sleeve_fit: 0.8}
+zip_hoodie: {text: "Open hoodie with zip", group: tops, type: top, color: navy, sleeves: 1, collar: hood, cuff: rib, gather: 0.6, pocket: hips, open: 0.35, close: zip, fit: 0.65, sleeve_fit: 0.8}
+jersey: {text: "Sports shirt with number", group: tops, type: top, color: royal, sleeves: 0.5, fit: 0.7, neck: v, neck_depth: 0.1, trim_color: white, paint: [{type: print, shape: text, text: "7", color: white, size: 0.18}, {type: print, shape: text, text: "7", color: white, size: 0.22, side: back}]}
+
+# jackets and coats, put them after the top
+leather_jacket: {text: "Biker jacket", group: jackets, type: top, color: charcoal dark, sleeves: 1, collar: lapel, collar_size: 0.8, open: 0.3, close: zip, gather: 0.3, length: 0.6, fit: 0.5, sleeve_fit: 0.6, pocket: hips}
+denim_jacket: {text: "Jeans jacket", group: jackets, type: top, color: denim, sleeves: 1, collar: shirt, open: 0.3, close: buttons, pocket: two_chest, length: 0.65, fit: 0.55, sleeve_fit: 0.6, trim_color: dark_denim, paint: [denim]}
+bomber: {text: "Bomber jacket", group: jackets, type: top, color: olive, sleeves: 1, collar: stand, collar_size: 0.6, cuff: rib, gather: 1, open: 0.25, close: zip, fit: 0.75, sleeve_fit: 1, trim_color: charcoal, length: 0.7}
+college_jacket: {text: "Jacket with light sleeves and letter", group: jackets, type: top, color: dark_red, sleeve_color: cream, sleeves: 1, collar: stand, collar_size: 0.6, cuff: rib, gather: 0.8, open: 0.2, close: buttons, trim_color: cream, fit: 0.7, sleeve_fit: 0.8, length: 0.75, paint: [{type: print, shape: text, text: A, size: 0.09, x: 0.06, y: 0.72, color: cream}]}
+puffer_jacket: {text: "Thick winter jacket", group: jackets, type: top, color: orange, sleeves: 1, collar: stand, collar_size: 1.1, cuff: rib, gather: 0.7, close: zip, fit: 1, sleeve_fit: 1.4, paint: [{type: stripes, color: rust, width: 0.006, gap: 0.05}]}
+puffer_vest: {text: "Thick vest without sleeves", group: jackets, type: top, color: dark_green, sleeves: 0, collar: stand, open: 0.25, close: zip, fit: 0.9, paint: [{type: stripes, color: dark_green dark, width: 0.006, gap: 0.05}]}
+blazer: {text: "Suit jacket", group: jackets, type: top, color: navy, sleeves: 1, collar: lapel, open: 0.18, close: buttons, pocket: hips, fit: 0.4, waist: 0.2, length: 1.05}
+suit_vest: {text: "Waistcoat", group: jackets, type: top, color: charcoal, sleeves: 0, neck: v, neck_depth: 0.75, close: buttons, buttons: 4, fit: 0.25, waist: 0.3, length: 0.55}
+cardigan: {text: "Open knitted jacket", group: jackets, type: top, color: rose, sleeves: 1, neck: v, open: 0.4, close: buttons, fit: 0.55, cuff: rib, paint: [knit]}
+coat: {text: "Long coat with lapels", group: jackets, type: top, color: camel, sleeves: 1, collar: lapel, collar_size: 1.2, open: 0.2, close: buttons, pocket: hips, length: 2.1, fit: 0.6, flare: 0.25}
+trench_coat: {text: "Detective coat, wear a belt over it", group: jackets, type: top, color: beige, sleeves: 1, collar: lapel, collar_size: 1.4, open: 0.12, close: buttons, length: 2.3, fit: 0.5, waist: 0.5, flare: 0.4}
+raincoat: {text: "Yellow raincoat with hood", group: jackets, type: top, color: yellow, sleeves: 1, collar: hood, close: buttons, pocket: hips, length: 1.5, fit: 0.9, flare: 0.3, sleeve_fit: 1}
+lab_coat: {text: "White coat for doctors and scientists", group: jackets, type: top, color: white, sleeves: 1, collar: lapel, open: 0.3, close: buttons, pocket: hips, length: 1.9, fit: 0.6}
+hi_vis_vest: {text: "Warning vest", group: jackets, type: top, color: "#e8f03c", sleeves: 0, neck: v, neck_depth: 0.3, open: 0.15, close: zip, fit: 0.8, length: 0.8, paint: [{type: block, area: band, at: 0.35, width: 0.035, color: silver}, {type: block, area: band, at: 0.6, width: 0.035, color: silver}]}
+
+# dresses
+summer_dress: {text: "Light dress with straps", group: dresses, type: top, color: yellow, length: 1.9, sleeves: 0, neck: tank, neck_depth: 0.2, fit: 0.15, waist: 0.6, flare: 0.75, flare_from: 0.46}
+flower_dress: {text: "Dress with flowers and short sleeves", group: dresses, type: top, color: sky, length: 2, sleeves: 0.3, puff: 0.5, neck: scoop, neck_depth: 0.15, fit: 0.2, waist: 0.6, flare: 0.8, flare_from: 0.46, paint: [{type: dots, shape: flower, color: white, size: 0.03, gap: 0.06}]}
+evening_dress: {text: "Long elegant dress", group: dresses, type: top, color: wine, length: 3, sleeves: 0, neck: tank, neck_depth: 0.4, fit: 0, waist: 0.6, flare: 0.28, flare_from: 0.30}
+mini_dress: {text: "Short tight dress", group: dresses, type: top, color: black, length: 1.4, sleeves: 0, neck: tank, fit: 0.05, waist: 0.5, flare: 0.1}
+sweater_dress: {text: "Long sweater worn as a dress", group: dresses, type: top, color: beige, length: 1.5, sleeves: 1, neck: high, fit: 0.5, cuff: rib, paint: [knit]}
+bathrobe: {text: "Bathrobe, wear a sash over it", group: dresses, type: top, color: light_gray, length: 2.2, sleeves: 0.9, sleeve_fit: 1.1, collar: lapel, collar_size: 1.3, open: 0.15, fit: 0.6}
+
+# trousers
+jeans: {text: "Blue jeans", group: trousers, type: bottom, color: denim, paint: [denim]}
+skinny_jeans: {text: "Tight jeans", group: trousers, type: bottom, color: dark_denim, width: 0.1, knee: 0.05, hem_width: 0.05, paint: [{type: denim, fade: 0.3}]}
+baggy_jeans: {text: "Wide jeans", group: trousers, type: bottom, color: light_denim, width: 1, knee: 1.1, hem_width: 1.3, rise: 0.34, paint: [denim]}
+flared_jeans: {text: "Jeans that open at the bottom", group: trousers, type: bottom, color: denim, width: 0.15, knee: 0.15, hem_width: 1.9, paint: [denim]}
+torn_jeans: {text: "Old jeans with patches and dirt", group: trousers, type: bottom, color: light_denim, paint: [denim, {type: patches, count: 3}, {type: dirt, amount: 0.3}]}
+capri: {text: "Three-quarter trousers", group: trousers, type: bottom, color: midnight, length: 2.45, width: 0.4, hem_width: 0.6}
+cargo_pants: {text: "Work trousers with pockets", group: trousers, type: bottom, color: olive, width: 0.7, knee: 0.7, hem_width: 0.6, pocket: cargo}
+joggers: {text: "Sweatpants", group: trousers, type: bottom, color: gray, width: 0.7, knee: 0.6, hem_width: 0.5, cuff: rib, waistband: elastic}
+track_pants: {text: "Sports trousers with side stripes", group: trousers, type: bottom, color: navy, width: 0.5, waistband: elastic, paint: [{type: side_stripe, count: 2, color: white}]}
+suit_pants: {text: "Suit trousers with ironed crease", group: trousers, type: bottom, color: navy, width: 0.4, knee: 0.4, hem_width: 0.45, crease_line: true}
+chinos: {text: "Cotton trousers", group: trousers, type: bottom, color: tan, width: 0.3, knee: 0.25, hem_width: 0.25}
+leggings: {text: "Tight stretch trousers", group: trousers, type: bottom, color: charcoal, width: 0, knee: 0, hem_width: 0, rise: 0.48, waistband: none}
+shorts: {text: "Short trousers", group: trousers, type: bottom, color: tan, length: 1.75, width: 0.6, hem_width: 0.9}
+sport_shorts: {text: "Wide sport shorts", group: trousers, type: bottom, color: royal, length: 1.8, width: 0.8, hem_width: 1.3, waistband: elastic, paint: [{type: side_stripe, color: white}]}
+hot_pants: {text: "Very short jeans", group: trousers, type: bottom, color: light_denim, length: 1.35, width: 0.3, hem_width: 0.5, rise: 0.46, paint: [denim]}
+overalls: {text: "Dungarees with bib and straps", group: trousers, type: bottom, color: denim, width: 0.7, knee: 0.7, hem_width: 0.8, bib: 0.85, straps: straight, cuff: rolled, length: 2.85, paint: [denim]}
+work_overalls: {text: "Mechanic dungarees with crossed straps", group: trousers, type: bottom, color: blue, width: 0.8, knee: 0.8, hem_width: 0.7, bib: 0.8, straps: crossed, pocket: cargo, paint: [{type: dirt, amount: 0.35}]}
+dungaree_shorts: {text: "Short dungarees", group: trousers, type: bottom, color: denim, width: 0.7, hem_width: 1, bib: 0.8, straps: straight, length: 1.65, cuff: rolled, paint: [denim]}
+
+# skirts
+skirt: {text: "Simple A-line skirt", group: skirts, type: skirt, color: dark_red, length: 1.75, flare: 0.5}
+mini_skirt: {text: "Short skirt", group: skirts, type: skirt, color: denim, length: 1.35, flare: 0.3, fit: 0.1, paint: [denim]}
+pleated_skirt: {text: "Short skirt with folds", group: skirts, type: skirt, color: navy, length: 1.5, flare: 0.6, pleats: 16}
+pencil_skirt: {text: "Tight office skirt", group: skirts, type: skirt, color: charcoal, length: 1.95, flare: 0, fit: 0}
+long_skirt: {text: "Long wide skirt", group: skirts, type: skirt, color: sage, length: 2.8, flare: 0.45, fit: 0.3}
+kilt: {text: "Checked skirt with folds", group: skirts, type: skirt, color: dark_green, length: 1.9, flare: 0.3, pleats: 14, pleat_depth: 0.4, paint: [{type: plaid, color: navy, color2: yellow, size: 0.07}]}
+
+# shoes
+sneakers: {text: "Sneakers with laces", group: shoes, type: shoes, color: white, laces: 4, sole: 0.5, sole_color: cream}
+high_tops: {text: "High sneakers with white cap", group: shoes, type: shoes, color: red, height: 0.35, laces: 5, sole: 0.4, sole_color: white, cap: true, trim_color: white}
+running_shoes: {text: "Bulky sports shoes", group: shoes, type: shoes, color: light_gray, laces: 3, sole: 0.8, size: 1.3, sole_color: orange, trim_color: orange, cap: true}
+skate_shoes: {text: "Wide flat shoes", group: shoes, type: shoes, color: charcoal, laces: 4, size: 1.35, toe: 0.8, sole: 0.45, sole_color: white}
+dress_shoes: {text: "Elegant leather shoes", group: shoes, type: shoes, height: 0, color: dark_brown, laces: 3, toe: 0.2, sole: 0.25, heel: 0.12, sole_color: black, size: 1.05, detail_color: black}
+loafers: {text: "Slip-on shoes", group: shoes, type: shoes, height: 0, color: brown, toe: 0.4, sole: 0.25, sole_color: dark_brown, size: 1.1}
+work_boots: {text: "Heavy boots", group: shoes, type: shoes, color: leather, height: 0.42, size: 1.3, toe: 0.9, sole: 0.8, sole_color: dark_brown, laces: 4, detail_color: cream, cuff: true, trim_color: brown}
+farm_boots: {text: "Simple round boots", group: shoes, type: shoes, color: brown, height: 0.45, size: 1.3, toe: 0.9, sole: 0.5, sole_color: dark_brown, shaft: 0.5}
+rubber_boots: {text: "High rubber boots over the trousers", group: shoes, type: shoes, color: dark_green, height: 0.8, size: 1.25, toe: 0.8, sole: 0.5, sole_color: tan, shaft: 0.7, over: true}
+knee_boots: {text: "Elegant boots up to the knee", group: shoes, type: shoes, color: black, height: 0.95, toe: 0.2, heel: 0.35, sole: 0.2, size: 1.05, shaft: 0.25, over: true, sole_color: black}
+cowboy_boots: {text: "Boots with heel", group: shoes, type: shoes, color: camel, height: 0.7, toe: 0.1, heel: 0.25, sole: 0.25, size: 1.1, shaft: 0.5, sole_color: dark_brown, cuff: true, trim_color: brown}
+heels: {text: "High heels", group: shoes, type: shoes, height: 0, color: red, heel: 0.7, toe: 0.05, sole: 0.1, size: 1, sole_color: black}
+ballerinas: {text: "Flat light shoes", group: shoes, type: shoes, height: 0, color: pink, toe: 0.4, sole: 0.1, size: 1, sole_color: tan}
+slippers: {text: "House slippers", group: shoes, type: shoes, color: sky, open: slipper, sole: 0.35, size: 1.2}
+sandals: {text: "Sandals", group: shoes, type: shoes, color: brown, open: sandal, sole: 0.35, sole_color: tan}
+short_socks: {text: "Short socks", group: shoes, type: socks, color: white, height: 0.25}
+knee_socks: {text: "Socks up to the knee", group: shoes, type: socks, color: white, height: 0.95}
+stockings: {text: "Stockings over the knee", group: shoes, type: socks, color: charcoal, height: 1.35}
+
+# head and face
+straw_hat: {text: "Farmer hat", group: head, type: hat, shape: straw, color: straw, trim_color: brown, tilt: 17, low: -0.05}
+baseball_cap: {text: "Baseball cap", group: head, type: hat, shape: cap, color: red}
+cap_backwards: {text: "Cap with the visor to the back", group: head, type: hat, shape: cap, color: navy, turn: 180}
+beanie: {text: "Knitted hat", group: head, type: hat, shape: beanie, color: mustard}
+sunglasses: {text: "Dark glasses", group: head, type: glasses, shape: square, color: black, lens: black, thick: 1.3}
+aviators: {text: "Pilot sunglasses", group: head, type: glasses, shape: aviator, color: gold, lens: dark_brown, thick: 0.7}
+reading_glasses: {text: "Round glasses", group: head, type: glasses, shape: round, color: dark_brown}
+balaclava: {text: "Robber mask with opening for the eyes", group: head, type: mask, kind: balaclava, color: black}
+face_bandana: {text: "Cloth over mouth and nose", group: head, type: mask, kind: bandana, color: red, loose: 0.5, paint: [{type: dots, color: white, size: 0.012, gap: 0.03}]}
+work_gloves: {text: "Wide gloves", group: hands, type: gloves, color: camel, loose: 0.8, length: 0.88}
+thief_gloves: {text: "Thin dark gloves", group: hands, type: gloves, color: charcoal, loose: 0}
+tool_belt: {text: "Belt with pouches", group: waist, type: belt, color: leather, pouches: 3, holster: true, buckle: big}

@@ -1,0 +1,12 @@
+name: Zola
+description: Singer with a big afro and a long evening dress
+style: tall
+body: {sex: female}
+skin: {color: skin_dark}
+eyes: {color: brown}
+hair: {style: afro, color: hair_black}
+clothes:
+- {type: evening_dress, color: wine}
+- {type: heels, color: gold}
+- {type: jewelry, kind: hoops}
+- {type: held, item: phone}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Designer</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<aside id="rail">
+  <header>
+    <h1 id="board-title"></h1>
+    <p id="progress"></p>
+    <input type="search" id="search" placeholder="Search names" aria-label="Search names" hidden>
+  </header>
+  <nav id="decisions" aria-label="Decisions"></nav>
+  <footer>
+    <label for="board-note">Note for everything</label>
+    <textarea id="board-note" rows="3" placeholder="For example: friendlier faces, stronger colours"></textarea>
+    <button id="finish" class="primary">Send to AI</button>
+    <p id="saved" role="status"></p>
+  </footer>
+</aside>
+
+<div id="stage">
+  <main id="main">
+    <section id="brief">
+      <div id="images"></div>
+      <div id="brief-text">
+        <p id="group"></p>
+        <h2 id="title"></h2>
+        <p id="context"></p>
+        <p id="message"></p>
+      </div>
+    </section>
+    <div id="tools">
+      <div class="switch" id="pictures" role="group" aria-label="Pictures show">
+        <button data-picture="front" aria-pressed="true">Front</button>
+        <button data-picture="back" aria-pressed="false">Back</button>
+        <button data-picture="face" aria-pressed="false">Face</button>
+      </div>
+      <button id="compare" aria-pressed="false">Compare</button>
+      <button id="compare-show" class="primary" hidden>Show side by side</button>
+      <span id="keys"></span>
+    </div>
+    <ol id="variants"></ol>
+    <p id="nothing" hidden>No name matches.</p>
+    <section id="answer">
+      <label for="decision-note" id="decision-label">Note for this decision</label>
+      <textarea id="decision-note" rows="2" placeholder="What is missing? For example: number 3, but with shorter hair"></textarea>
+      <label id="more-label"><input type="checkbox" id="more"> None fits yet, make new variants</label>
+    </section>
+  </main>
+
+  <section id="large" hidden aria-label="Large view">
+    <header>
+      <button id="large-previous" title="Previous (left arrow)">‹ Previous</button>
+      <button id="large-next" title="Next (right arrow)">Next ›</button>
+      <h2 id="large-title"></h2>
+      <button id="large-close" title="Close (Escape)">Close</button>
+    </header>
+    <div id="large-body">
+      <div id="large-view">
+        <div class="slot" id="large-slot"><canvas id="big" aria-label="3D view. Drag to turn, wheel to zoom, double click to reset."></canvas></div>
+        <div class="bar" id="large-bar"></div>
+      </div>
+      <div id="large-side"></div>
+    </div>
+  </section>
+</div>
+
+<section id="editor" hidden aria-label="Editor"></section>
+
+<div id="done" hidden>
+  <div>
+    <h2>Sent to the AI</h2>
+    <p>Your choices, notes and edits are saved. You can close this tab.</p>
+  </div>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
